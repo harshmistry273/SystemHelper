@@ -1,0 +1,10 @@
+langchain-community
+langchain-huggingface
+langchain-pinecone
+langchain-ollama
+langchain-text-splitters
+pinecone
+torch
+chromadb
+jq
+streamlit
